@@ -55,6 +55,7 @@ function updateDate() {
     dateDisplay.textContent = now.toLocaleDateString('en-US', options);
 }
 
+// 
 // Weather Function (Real-Time API)
 async function checkWeather(cityQuery) {
     if (!cityQuery) return;
