@@ -131,6 +131,11 @@ async function checkWeather(cityQuery) {
     }
 }
 
+// Extend the capital in Stare including each town in the region
+searchBtn.addEventListener("select", () => {
+    checkWeather(townInput.value);
+    }); 
+
 // Event Listeners
 searchBtn.addEventListener("click", () => {
     checkWeather(cityInput.value);
